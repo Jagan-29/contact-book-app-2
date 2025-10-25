@@ -1,0 +1,255 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", "Inter", sans-serif;
+  transition: all 0.3s ease;
+}
+
+/* Background Gradient */
+body {
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  min-height: 100vh;
+  padding: 40px 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 🌟 Hero Section */
+.hero-section {
+  text-align: center;
+  margin-bottom: 40px;
+  animation: fadeInDown 0.8s ease;
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.app-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #004aad;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  color: #555;
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+/* Hero Image Section */
+.hero-image-container {
+  position: relative;
+  width: 100%;
+  max-width: 550px;
+  border-radius: 18px;
+  overflow: hidden;
+  margin: 0 auto;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.hero-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  filter: brightness(70%);
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  width: 90%;
+}
+
+.hero-text h2 {
+  font-size: 1.4rem;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.hero-text p {
+  font-size: 0.9rem;
+  color: #eaeaea;
+}
+
+/* 🧊 Modern Cards */
+.main-content {
+  width: 100%;
+  max-width: 550px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  border: 1px solid rgba(255,255,255,0.4);
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.section-title {
+  color: #004aad;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Inputs & Buttons */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+input {
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1.8px solid #dfe6e9;
+  font-size: 15px;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+input:focus {
+  border-color: #2193b0;
+  background-color: #fff;
+  box-shadow: 0 0 8px rgba(33,147,176,0.3);
+  transform: scale(1.02);
+}
+
+button {
+  padding: 14px;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  box-shadow: 0 5px 12px rgba(0,114,255,0.4);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0,114,255,0.5);
+}
+
+/* Search Card */
+.search-card input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1.8px solid #dfe6e9;
+  background: #f8f9fa;
+  font-size: 15px;
+}
+
+/* Contacts List */
+.contacts-card ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contacts-card li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border-radius: 14px;
+  padding: 14px 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  border-left: 5px solid #00b4db;
+  animation: slideUp 0.4s ease;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.contact-info span:first-child {
+  font-weight: 600;
+  color: #333;
+  font-size: 16px;
+}
+
+.contact-info span:nth-child(2),
+.contact-info span:nth-child(3) {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Buttons for Edit/Delete */
+.contact-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.contact-actions button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+  color: #fff;
+}
+
+.contact-actions .edit {
+  background: #f39c12;
+}
+
+.contact-actions .edit:hover {
+  background: #d68910;
+  transform: scale(1.1);
+}
+
+.contact-actions .delete {
+  background: #e74c3c;
+}
+
+.contact-actions .delete:hover {
+  background: #c0392b;
+  transform: scale(1.1);
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .hero-text h2 { font-size: 1.2rem; }
+  .hero-text p { font-size: 0.85rem; }
+  .main-content { gap: 20px; }
+}
